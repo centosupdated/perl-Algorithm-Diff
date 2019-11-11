@@ -1,6 +1,6 @@
 Name:           perl-Algorithm-Diff
 Version:        1.1903
-Release:        9%{?dist}
+Release:        10%{?dist}
 Summary:        Compute `intelligent' differences between two files/lists
 License:        GPL+ or Artistic
 Group:          Development/Libraries
@@ -61,6 +61,9 @@ make test
 %{_mandir}/man3/Algorithm::DiffOld.3*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 1.1903-10
+- Rebuild with enable hardening (bug #1636329)
+
 * Thu Feb 08 2018 Fedora Release Engineering <releng@fedoraproject.org> - 1.1903-9
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
